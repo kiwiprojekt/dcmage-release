@@ -37,8 +37,8 @@ Safe Harbor, Teaching, or your own rules) and review every rule before export.
 - Consistent UID remapping, so one patient stays one patient across a cohort
 - Date shifting that preserves intervals between studies
 - Private tag handling: keep, remove or allowlist vendor blocks
-- Burned-in text detection and pixel redaction regions
-- Face defacing for head MR and CT volumes
+- Burned-in text detection with on-device OCR, and pixel redaction regions
+- Proposed face and ear redaction boxes on head CT and MR slices
 
 [Anonymizer overview](https://dcmage.com/dicom-anonymizer/) ·
 [Guide](https://docs.dcmage.com/guides/guide-anonymize/)
@@ -56,8 +56,8 @@ and measure in the same view, and switch to volume rendering.
 
 ### Also included
 
-- DICOM ↔ NIfTI conversion
-- DICOMDIR generation
+- Export a series to NIfTI-1 (`.nii.gz`)
+- Open a patient CD folder through its DICOMDIR
 - Structured Report (SR) viewing and editing
 - SHA-256 hash-chained audit log and signed integrity manifests
   ([audit trail](https://dcmage.com/dicom-audit-trail/))
