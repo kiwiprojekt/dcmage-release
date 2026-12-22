@@ -2,12 +2,13 @@
 
 **dcmage** is a DICOM workbench for editing metadata, anonymizing studies with DICOM PS3.15
 de-identification profiles, and inspecting volumes in 2D and 3D. It runs in your browser, as a
-native Mac app, or as a self-hosted Docker container, and it processes studies on your own
-machine.
+desktop app for Mac and Windows, or as a self-hosted Docker container, and it processes studies on
+your own machine.
 
 [Website](https://dcmage.com) ·
 [Web app](https://app.dcmage.com) ·
 [Mac App Store](https://apps.apple.com/app/dcmage/id6801503415?mt=12) ·
+[Microsoft Store](https://apps.microsoft.com/detail/9PPPS1QLPNQM) ·
 [Documentation](https://docs.dcmage.com) ·
 [r/dcmage](https://www.reddit.com/r/dcmage/)
 
@@ -68,6 +69,7 @@ and measure in the same view, and switch to volume rendering.
 | ----------- | ------------------------------------------------------------------------------------- |
 | Browser     | Open [app.dcmage.com](https://app.dcmage.com). Nothing to install.                    |
 | macOS       | [Download on the Mac App Store](https://apps.apple.com/app/dcmage/id6801503415?mt=12) |
+| Windows 11  | [Get it from the Microsoft Store](https://apps.microsoft.com/detail/9PPPS1QLPNQM)     |
 | Self-hosted | Run the Docker image below                                                            |
 
 ## Docker
